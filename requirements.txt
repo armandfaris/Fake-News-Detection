@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+joblib
+scikit-learn
+nltk
+requests
+beautifulsoup4
+PyPDF2
+plotly
+lime
